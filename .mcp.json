@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fanowl": {
+      "type": "http",
+      "url": "https://api.fanowl.dev/mcp",
+      "headers": {
+        "x-api-key": "${user_config.api_key}"
+      }
+    }
+  }
+}

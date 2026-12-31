@@ -1,0 +1,15 @@
+{
+  "name": "fanowl",
+  "description": "Skills by FanOwl for researching public social media data.",
+  "owner": {
+    "name": "FanOwl",
+    "email": "hello@fanowl.dev"
+  },
+  "plugins": [
+    {
+      "name": "fanowl",
+      "source": "./",
+      "description": "Five research skills over public social media data, with the FanOwl MCP server: competitor ads, comments, video transcripts, brand comparison and brand mentions."
+    }
+  ]
+}

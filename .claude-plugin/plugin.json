@@ -1,0 +1,31 @@
+{
+  "name": "fanowl",
+  "version": "0.1.0",
+  "description": "Five research skills over public social media data, with the FanOwl MCP server: competitor ads, comments, video transcripts, brand comparison and brand mentions.",
+  "author": {
+    "name": "FanOwl",
+    "email": "hello@fanowl.dev",
+    "url": "https://fanowl.dev"
+  },
+  "homepage": "https://fanowl.dev/mcp",
+  "repository": "https://github.com/fanowl/social-media-skills",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "ad library",
+    "transcripts",
+    "comments",
+    "mcp"
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "FanOwl API key",
+      "description": "Create one at https://fanowl.dev/app. New accounts get 100 free credits, no card needed.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://fanowl.dev/privacy"
+}
