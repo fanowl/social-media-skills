@@ -6,7 +6,7 @@ They run on the [FanOwl](https://fanowl.dev) API, which we make. It is a paid AP
 
 | Skill | Ask for | You get | Cost of the example |
 |---|---|---|---|
-| [competitor-ad-watch](skills/competitor-ad-watch) | "What ads is Gymshark running? Check again every Monday." | New and removed ads in the Meta, Google and LinkedIn libraries, offers and landing pages | [5 credits](examples/competitor-ad-watch.md) |
+| [competitor-ad-watch](skills/competitor-ad-watch) | "What ads is Gymshark running? Check again every Monday." | New and removed ads in the Meta, Google and LinkedIn libraries, offers and landing pages | [4 credits](examples/competitor-ad-watch.md) |
 | [comment-insights](skills/comment-insights) | "How did people take this video?" | Topics, questions and complaints, with literal quotes | [4 credits](examples/comment-insights.md) |
 | [video-to-notes](skills/video-to-notes) | "Turn this video into notes." | Key ideas with timestamps, from the transcript | [1 credit](examples/video-to-notes.md) |
 | [brand-compare](skills/brand-compare) | "Compare Nike, adidas and PUMA on TikTok." | Pace, median views, engagement and best posts | [3 credits](examples/brand-compare.md) |

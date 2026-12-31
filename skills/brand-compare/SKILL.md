@@ -35,4 +35,5 @@ For brands and companies. Do not use it to rate or rank private individuals.
 - It reads the latest 15 TikTok videos and 30 YouTube videos of each account. Say so next to the numbers.
 - Medians, not averages: one viral video does not change them. Name the outliers.
 - TikTok rounds views and likes from 10,000 up, and YouTube rounds the views in its lists. Do not read anything into small gaps.
+- YouTube gives relative dates ("1 month ago"), so its count of recent videos is approximate.
 - Recent videos are still collecting views. Compare brands that post at a similar pace, or say that it favors the slower one.

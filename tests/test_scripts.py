@@ -130,6 +130,11 @@ class Scripts(unittest.TestCase):
         self.assertIn("Ours", out)
         self.assertNotIn("Theirs", out)
 
+    def test_ads_empty_library(self):
+        out, _ = self.run_script(ADS, "Example", "--files", *self.files(linkedin={**LINKEDIN, "ads": []}))
+        self.assertIn("None listed.", out)
+        self.assertNotIn("| Newest |", out)
+
     def test_ads_calls_the_api_and_survives_a_blocked_library(self):
         out, err = self.run_script(ADS, "Example", "--domain", "example.com", "--country", "US", **self.server())
         self.assertIn("## Meta: 1 ads", out)

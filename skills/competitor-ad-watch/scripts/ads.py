@@ -122,6 +122,9 @@ def top(ads, key, count=5):
 def report(library, ads, complete, previous, rows):
     names = {"meta": "Meta", "google": "Google", "linkedin": "LinkedIn"}
     print(f"\n## {names[library]}: {len(ads)}{'' if complete else '+'} ads")
+    if not ads and previous is None:
+        print("\nNone listed.")
+        return
     if library == "linkedin":
         print("\nLinkedIn lists every ad of the last year, running or not.")
     if not complete:

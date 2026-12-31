@@ -2,7 +2,7 @@
 
 > What ads is Gymshark running in the US?
 
-Run on December 31, 2026. **5 credits:** Meta 3, Google 1, LinkedIn 1.
+Run on December 31, 2026. **4 credits:** Meta 3 and Google 1. LinkedIn had no ads in the US, which is free.
 
 ## What the agent wrote
 
@@ -13,7 +13,7 @@ Run on December 31, 2026. **5 credits:** Meta 3, Google 1, LinkedIn 1.
 - **Winter Sale, up to 50% off.** The newest ads, all from December 23, split between [men](https://www.facebook.com/ads/library/?id=2249578262320517) and [women](https://www.facebook.com/ads/library/?id=29669789866008886). The angle is New Year goals, not only the discount.
 - **WELCOME15, an extra 15% off.** Running since December 16 on product ads by category: [black basics](https://www.facebook.com/ads/library/?id=1896971378412453), [sports bras](https://www.facebook.com/ads/library/?id=1686653119926034), [leggings](https://www.facebook.com/ads/library/?id=2657181608116577).
 - **Google:** 40 ads on the first page, some first shown in 2021 and still running. Google shows no text for them.
-- **LinkedIn:** three job ads. It is not a sales channel for them.
+- **LinkedIn:** none in the US.
 
 **Worth testing**
 
